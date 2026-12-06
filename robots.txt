@@ -1,5 +1,8 @@
-# Public pages and assets may be crawled by search engines and AI search crawlers.
+# Allow OpenAI search and other crawlers to discover the public website.
 # Authentication and database rules, not robots.txt, protect private user data.
+User-agent: OAI-SearchBot
+Allow: /
+
 User-agent: *
 Allow: /
 
