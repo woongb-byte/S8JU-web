@@ -1,6 +1,13 @@
-# Allow OpenAI search and other crawlers to discover the public website.
+# Let AI search and other crawlers discover the public site.
 # Authentication and database rules, not robots.txt, protect private user data.
 User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+Allow: /
+
+User-agent: Google-Extended
 Allow: /
 
 User-agent: *
