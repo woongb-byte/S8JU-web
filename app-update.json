@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "android": {
     "enabled": true,
-    "latestPublishedVersionCode": 65,
-    "displayVersion": "0.1.0",
+    "latestPublishedVersionCode": 74,
+    "displayVersion": "0.1.1",
     "message": "최신 버전이 출시되었습니다. Google Play에서 S8JU 앱을 업데이트해 주세요."
   }
 }
